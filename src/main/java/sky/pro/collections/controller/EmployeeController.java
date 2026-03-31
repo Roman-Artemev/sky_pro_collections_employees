@@ -5,6 +5,7 @@ import sky.pro.collections.model.Employee;
 import sky.pro.collections.service.EmployeeService;
 
 import java.util.List;
+import java.util.Map;
 
 @RestController
 @RequestMapping("/employee")
@@ -39,7 +40,7 @@ public class EmployeeController {
     }
 
     @GetMapping()
-    public List<Employee> getEmployees() {
+    public Map<String, Employee> getEmployees() {
         return employeeService.getEmployees();
     }
 }
